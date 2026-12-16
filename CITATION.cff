@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-20857: Resolution of Conjectures 3 and 4 (arXiv:2610.22248)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/evolution-algebras-max-aut-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
