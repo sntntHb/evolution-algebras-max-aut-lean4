@@ -1,0 +1,23 @@
+{
+  "title": "FORM-20857: Resolution of Conjectures 3 and 4 (arXiv:2610.22248)",
+  "description": "Complete, self-contained, first-principles proof and Lean 4 formalization of Conjecture 3 (c:maxperfect) and Conjecture 4 (c:maxsimple) from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
